@@ -2,5 +2,8 @@ crea Multy editing  image con : (Qwen e flux2) edita imagini multiple, e animale
 Istalla Python 3.11: https://www.python.org/downloads/release/python-3110/
 Istalla Anaconda: https://www.anaconda.com/download
 istalla cursor: https://cursor.com/download
-clona progetto: 
+clona progetto: https://github.com/asprho-arkimete/Multy_editing_image_Qwen_flux2.git
+crea ambiente virtuale: python -m venv vq
+attiva ambiente: cd vq\Scripts, activate, cd.. cd..
+scarica le lora: 
 
