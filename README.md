@@ -67,7 +67,9 @@ hf download black-forest-labs/FLUX.2-klein-9B --include "scheduler/*" "text_enco
 
 Vengono scaricati automaticamente al primo utilizzo.
 
-### LoRA (facoltative)
+### LoRA 
+scarica le lora flux 2: https://huggingface.co/Asprho/megalora/tree/main e mettile nella cartella:'loraflux2'
+scarica le lora qwen 2.1 del file: 'lora qwen.txt' e mettile nella cartella: 'lora_qwen'
 
 Metti i file `.safetensors` nella cartella adatta, creandola se manca:
 
