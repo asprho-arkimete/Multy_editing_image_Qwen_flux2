@@ -8,5 +8,7 @@ attiva ambiente: cd vq\Scripts, activate, cd.. cd..
 scarica le lora: https://huggingface.co/Asprho/megalora/tree/main e mettile nella cartella: loraflux2
 scarica le lora per qwen 2.1 file: lora qwen.txt e mettile nella cartella : lora_qwen
 istalla cuda: pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu132
-istalla requisiti: requirements.txt
+istalla requisiti: pip install -r requirements.txt
+Avvia app per editing image : python qwen2.py
+Avvia app per editing clips : python edit_video.py
 
