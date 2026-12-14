@@ -5,5 +5,5 @@ istalla cursor: https://cursor.com/download
 clona progetto: https://github.com/asprho-arkimete/Multy_editing_image_Qwen_flux2.git
 crea ambiente virtuale: python -m venv vq
 attiva ambiente: cd vq\Scripts, activate, cd.. cd..
-scarica le lora: 
-
+scarica le lora: https://huggingface.co/Asprho/megalora/tree/main e mettile nella cartella: loraflux2
+scarica le lora per qwen 2.1 :
